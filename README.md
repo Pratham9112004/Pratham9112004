@@ -40,4 +40,3 @@ so teams can ship features gradually without redeploying.
 - **AI / LLM:** MCP servers · Claude Code plug-ins · RAG / GraphRAG · knowledge graphs
 - **Data stores:** PostgreSQL · SQLite · Redis · ChromaDB
 - **Tooling:** Docker · GitHub Actions · pytest
-- **Frontend:** React · Vite · Tailwind
