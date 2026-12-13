@@ -2,8 +2,9 @@
 
 **AI & backend engineer** · Undergrad student at DA-IICT
 
-I build systems that make AI agents more trustworthy and make an organization's
-knowledge usable, with solid Python backends underneath.
+I enjoy building software end to end, from clean APIs and data models to the AI
+features on top. I care about code that is well tested, easy to reason about, and
+solves a real problem.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratham-lakhani-1a16051b5/)
 
